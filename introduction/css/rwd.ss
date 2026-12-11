@@ -1,62 +1,103 @@
-<!DOCTYPE html>
-<html>
-<head>
-<link rel="stylesheet" href="css/rwd.css?version=0.1">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+* {
+  box-sizing: border-box;
+}
 
-<title>Page Title</title>
-</head>
-<body>
+body {
+  font-family: "Lucida Sans", sans-serif;
+  font-size: 17px;
+}
 
-<div class="grid-container">
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    'header'
+    'menu'
+    'main'
+    'facts'
+    'footer';
+  background-color: white;
+  gap: 10px;  
+}
 
-<div class="header"><h1>Personal Profile Web page of Joe Gene Quesada</h1></div>
+.header {
+  grid-area: header;
+  background-color: purple;
+  text-align: center;
+  color: #ffffff;
+}
 
-<div class="menu">
-  <ul>
-    <li>The Flight</li>
-    <li>The City</li>
-    <li>The Island</li>
-    <li>The Food</li>
-  </ul>
-</div>
+.header > h1 {
+  font-size: 40px;
+}
 
-<div class="content">
-  <h1>The City</h1>
-  <p>Chania is the capital of the Chania region on the island of Crete.</p>
-  <p>The city can be divided in two parts, the old town and the modern city. The old town is situated next to the old harbour and is the matrix around which the whole urban area was developed.</p>
-  <p>Chania lies along the north west coast of the island Crete.</p>
-</div>  
-
-<div class="facts">
-  <h2>Facts:</h2>
-  <ul>
-    <li>Chania is a city on the island of Crete</li>
-    <li>Crete is a Greek island in the Mediterranean Sea</li>
-  </ul>
-</div>
-
-<div class="footer"><p>Resize the browser window to see the responsive effect.</p></div>
+.menu {
+  grid-area: menu;
+  }
   
-</div>
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
 
+.menu li {
+  padding: 8px;
+  margin-bottom: 7px;
+  background-color: #33b5e5;
+  color: #ffffff;
+}
 
-About Me<br>
- ( Do not include birthdate / age / contact information)<br>
-Education / Achievements<br>
-Course  BS Computer Science Ateneo de Manila 1992 <br>
-        MS Computer and Informatio Systems University of Michigan 2000<br>
-IT Experience<br>
- Programmer Analyst  SSCI Inc. 1992-1993 <br>
-Hobbies & Interests<br>
-Goals In Life / Dream<br>
- To challenge my students to achieve their goals and dreams in IT<br>
- To start startups with my students and aim for Unicorn status<br>
-<br>Picture Gallery
-<p>
-<img src="https://apc.csf.ph/pictures/albums/album38/2018_1213_19493200.sized.jpg" alt="Christmas activity with GK Hiyas ng Calamba" width="1176" height="1184"> 
-</p>
-
+.menu li:hover {
+  background-color: #0099cc;
+}
   
-</body>
-</html>
+.content {
+  grid-area: main;
+}
+
+.content > h1 {
+  font-size: 30px;
+  margin-bottom: 7px;
+}
+
+.content > p {
+  margin-bottom: 7px;
+}
+
+.facts {
+  grid-area: facts;
+  border: 1px solid #0099cc;
+  background-color: beige;
+  padding: 10px;
+}
+
+.facts > h2 {
+  font-size: 20px;
+}
+
+.facts li {
+  margin-bottom: 5px;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #0099cc;
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;}
+}
+
+@media (min-width: 768px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+}
