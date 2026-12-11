@@ -8,7 +8,9 @@
     <title>Alfonso Luis D. Salgado - About Me</title>
 
     <!-- CSS Grid stylesheet (path is relative to this index.html) -->
-    <link rel="stylesheet" href="css/css-grid.css">
+    <link rel="stylesheet" href="css/css-gridd.css">
+    <!-- Flexbox stylesheet -->
+    <link rel="stylesheet" href="css/flexbox.css">
 
     <!--
         Page-specific adjustments for grids that hold images.
@@ -31,6 +33,23 @@
             max-width: 100%;
             height: auto;
             margin: 0 auto 8px;
+        }
+
+        /* Flexbox row for the game covers.
+           flexbox.css makes each box 100px wide, so the covers are
+           shrunk to 100px to fit. Its 30px text is too big for titles
+           in a 100px box, so captions are reduced to 13px. */
+        .flex-cards {
+            justify-content: center;
+            border-radius: 6px;
+        }
+        .flex-cards > div {
+            font-size: 13px;
+            line-height: 1.3;
+        }
+        .flex-cards img {
+            display: block;
+            margin: 0 auto 6px;
         }
 
         /* Center the whole page in a readable column */
@@ -113,30 +132,30 @@
         </p>
         <p>Some favorites:</p>
 
-        <!-- Grid replaces the old <ul> list -->
-        <div class="container image-grid">
+        <!-- Flexbox: boxes sit in a row and wrap to the next line when space runs out -->
+        <div class="container_flex flex-cards">
             <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/HOIV.png?raw=true" 
                     alt="Hearts of Iron IV cover" 
-                    width="250" 
-                    height="150">
+                    width="100" 
+                    height="60">
                 <strong>Hearts of Iron IV</strong>
             </div>
             <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/WH.jpg?raw=true" 
                     alt="Warhammer cover" 
-                    width="250" 
-                    height="150">
+                    width="100" 
+                    height="60">
                 <strong>Total War: WARHAMMER III</strong>
             </div>
             <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/DOW.jpg?raw=true" 
                     alt="Dawn of war cover" 
-                    width="250" 
-                    height="150">
+                    width="100" 
+                    height="60">
                 <strong>Warhammer 40,000: Dawn of War</strong>
             </div>
         </div>
