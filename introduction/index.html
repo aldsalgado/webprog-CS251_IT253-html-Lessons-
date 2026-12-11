@@ -6,6 +6,33 @@
     <meta name="description" content="Personal About Me page of Alfonso Luis D. Salgado">
     <meta name="author" content="Alfonso Luis D. Salgado">
     <title>Alfonso Luis D. Salgado - About Me</title>
+
+    <!-- CSS Grid stylesheet (path is relative to this index.html) -->
+    <link rel="stylesheet" href="css/css-grid.css">
+
+    <!--
+        Page-specific adjustments for grids that hold images.
+        css-grid.css fixes rows at 80px and 200px and sets 30px text,
+        which suits the numbered-box demo but makes 250px images
+        overflow their cells. Keep this block BELOW the <link>
+        so it wins over the rules in css-grid.css.
+    -->
+    <style>
+        .image-grid {
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-rows: none;
+            grid-auto-rows: auto;
+        }
+        .image-grid > div {
+            font-size: 18px;
+        }
+        .image-grid img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 8px;
+        }
+    </style>
 </head>
 <body>
 
@@ -61,64 +88,67 @@
             a lot of my favorite games are RTS (Real time Strategy) while fun, require a lot of micromanagement making every win worth it
         </p>
         <p>Some favorites:</p>
-        <ul>
-            <li>
-                <strong>Hearts of Iron IV</strong><br>
+
+        <!-- Grid replaces the old <ul> list -->
+        <div class="container image-grid">
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/HOIV.png?raw=true" 
                     alt="Hearts of Iron IV cover" 
                     width="250" 
                     height="150">
-            </li>
-            <li>
-                <strong>Total War: WARHAMMER III</strong><br>
+                <strong>Hearts of Iron IV</strong>
+            </div>
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/WH.jpg?raw=true" 
                     alt="Warhammer cover" 
                     width="250" 
                     height="150">
-            </li>
-            <li>
-                <strong>Warhammer 40,000: Dawn of War</strong><br>
+                <strong>Total War: WARHAMMER III</strong>
+            </div>
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/DOW.jpg?raw=true" 
                     alt="Dawn of war cover" 
                     width="250" 
                     height="150">
-            </li>
-        </ul>
+                <strong>Warhammer 40,000: Dawn of War</strong>
+            </div>
+        </div>
 
         <h3> <strong>HISTORY </strong></h3>
         <p>
             I was always a huge fan of learning about history, of the history of the human species
         </p>
         <p>My favorite topic to learn about was of the Counter-revolution:</p>
-        <ul>
-            <li>
-                <strong> French Catholic and Royal Army</strong><br>
+
+        <div class="container image-grid">
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/ROI.jpg?raw=true" 
                     alt="Vendeen" 
                     width="250" 
                     height="250">
-            </li>
-            <li>
-                <strong>Spanish Nationalists</strong><br>
+                <strong>French Catholic and Royal Army</strong>
+            </div>
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/PRI.jpg?raw=true" 
                     alt="Falange" 
                     width="250" 
                     height="250">
-            </li>
-            <li>
-                <strong>Russian White Army</strong><br>
+                <strong>Spanish Nationalists</strong>
+            </div>
+            <div>
                 <img 
                     src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/RUS.jpg?raw=true" 
                     alt="White Army" 
                     width="250" 
                     height="250">
-            </li>
-        </ul>
+                <strong>Russian White Army</strong>
+            </div>
+        </div>
     </div>
 
     <hr>
@@ -138,52 +168,41 @@
         <h2>Picture Gallery</h2>
         <p>My photos:</p>
 
-     
-        <table border="1" cellpadding="8" cellspacing="0">
-            <caption><strong>Personal Photo Gallery</strong></caption>
-            <tbody>
-                <tr>
-                    <td align="center">
-                        <img 
-                            src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/BER.webp?raw=true" 
-                            alt="Bear" 
-                            width="250" 
-                            height="250">
-                        <br>
-                        <small>Bear</small>
-                    </td>
-                    <td align="center">
-                        <img 
-                            src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/BSR.webp?raw=true" 
-                            alt="Bowser from Universal Studios" 
-                            width="250" 
-                            height="250">
-                        <br>
-                        <small>Bowser from Universal Studios</small>
-                    </td>
-                </tr>
-                <tr>
-                    <td align="center">
-                        <img 
-                            src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/HRS.webp?raw=true" 
-                            alt="Horse Park" 
-                            width="250" 
-                            height="250">
-                        <br>
-                        <small>Horse Park</small>
-                    </td>
-                    <td align="center">
-                        <img 
-                            src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/LMA.webp?raw=true" 
-                            alt="Llamas" 
-                            width="250" 
-                            height="250">
-                        <br>
-                        <small>Llamas</small>
-                    </td>
-                </tr>
-            </tbody>
-        </table>
+        <!-- Grid replaces the old layout <table> -->
+        <div class="container image-grid">
+            <div>
+                <img 
+                    src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/BER.webp?raw=true" 
+                    alt="Bear" 
+                    width="250" 
+                    height="250">
+                <small>Bear</small>
+            </div>
+            <div>
+                <img 
+                    src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/BSR.webp?raw=true" 
+                    alt="Bowser from Universal Studios" 
+                    width="250" 
+                    height="250">
+                <small>Bowser from Universal Studios</small>
+            </div>
+            <div>
+                <img 
+                    src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/HRS.webp?raw=true" 
+                    alt="Horse Park" 
+                    width="250" 
+                    height="250">
+                <small>Horse Park</small>
+            </div>
+            <div>
+                <img 
+                    src="https://github.com/aldsalgado/webprog-CS251_IT253-html-Lessons-/blob/main/images/LMA.webp?raw=true" 
+                    alt="Llamas" 
+                    width="250" 
+                    height="250">
+                <small>Llamas</small>
+            </div>
+        </div>
     </div>
 
     <hr>
