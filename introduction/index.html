@@ -32,6 +32,36 @@
             height: auto;
             margin: 0 auto 8px;
         }
+
+        /* Center the whole page in a readable column */
+        body {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #89cff0; /* baby blue */
+            line-height: 1.5;
+        }
+
+        /* Each section becomes its own box */
+        .card {
+            background-color: #ffffff;
+            border: 2px solid #2b6f9e; /* outline around each box */
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Center headings, images and the footer; paragraphs stay left-aligned */
+        h1, h2, h3,
+        #education > a,
+        #footer {
+            text-align: center;
+        }
+        #education img {
+            display: block;
+            margin: 0 auto;
+        }
     </style>
 </head>
 <body>
@@ -46,8 +76,6 @@
            I mostly enjoy passive activities, such as Video games and learning about history, a LOT of history, as well as interacting with any and all things digital
         </p>
     </div>
-
-    <hr>
 
     <div class="card" id="education">
         <h2>My Education</h2>
@@ -65,8 +93,6 @@
         </p>
     </div>
 
-    <hr>
-
     <div class="card" id="it-experience">
         <h2>IT Experience</h2>
         <p>
@@ -77,8 +103,6 @@
             game file configuration rather than an actual building a software from scratch like with Python and C++.
         </p>
     </div>
-
-    <hr>
 
     <div class="card" id="hobbies">
         <h2>Hobbies &amp; Interests</h2>
@@ -151,8 +175,6 @@
         </div>
     </div>
 
-    <hr>
-
     <div class="card" id="goals">
         <h2>Goals In Life / Dream</h2>
         <ol>
@@ -161,8 +183,6 @@
             <li>Goal 3: Travel (Preferably Europe)</li>
         </ol>
     </div>
-
-    <hr>
 
     <div class="card gallery" id="gallery">
         <h2>Picture Gallery</h2>
@@ -204,8 +224,6 @@
             </div>
         </div>
     </div>
-
-    <hr>
 
     <footer id="footer">
         <p>[Insert Closing Note, e.g., Might be updated in the future]</p>
